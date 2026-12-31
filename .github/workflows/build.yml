@@ -7,6 +7,9 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: LyricsOverlay
     steps:
       - uses: actions/checkout@v4
 
@@ -82,5 +85,5 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: GungaLyrics-APKs
-          path: out/*.apk
+          path: LyricsOverlay/out/*.apk
           if-no-files-found: error
